@@ -562,3 +562,5 @@ python scripts/record.py runs/<run>/best_checkpoint.pt
 ```
 
 Run outputs live under `runs/<run_name>/` (gitignored), so train before watching.
+
+<sub>This is a personal project, not affiliated with my employer. All views are my own.</sub>
