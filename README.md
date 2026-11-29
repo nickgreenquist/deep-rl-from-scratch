@@ -77,7 +77,7 @@ What that looks like in play — greedy rollouts from the best LunarLander check
 
 Three episodes scoring 254 / 273 / 266 — all three land on the pad rather than crashing or hovering out the clock, which is the behaviour the 200-point "solved" threshold is meant to capture.
 
-Full experiment log in [`docs/dev/SESSION_LOGS.md`](docs/dev/SESSION_LOGS.md); specs in [`docs/dev/PLAN.md`](docs/dev/PLAN.md). Every run directory is self-describing — resolved config, git SHA, package versions, W&B history, best + final checkpoints — across the 63 five-million-step runs (~60 core-hours on a laptop CPU) behind these numbers.
+Full experiment log in `PLAN.md`. Every run directory is self-describing — resolved config, git SHA, package versions, W&B history, best + final checkpoints — across the 63 five-million-step runs (~60 core-hours on a laptop CPU) behind these numbers.
 
 ## Results — Phase 2: PPO on MinAtar (and why the on-ramp mattered)
 

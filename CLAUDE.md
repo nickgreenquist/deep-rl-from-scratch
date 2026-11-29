@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Guide for Claude Code sessions on this repo. At session start read `docs/dev/HANDOFF.md` if non-empty, then `docs/dev/STATUS.md` — that is the only mandatory read; everything else is on demand per "Plan and status" below.
+Guide for Claude Code sessions on this repo. At session start read `HANDOFF.md` if non-empty, then `STATUS.md` — that is the only mandatory read; everything else is on demand per "Plan and status" below.
 
 ## What this project is
 
@@ -39,11 +39,11 @@ From-scratch deep RL in PyTorch, built as a portfolio piece over multiple months
 
 Session start, in this order — stop as soon as you can act:
 
-1. `docs/dev/HANDOFF.md` — only if non-empty (mid-handoff). A continuation note for a session resuming after a context clear: read it, fold anything durable into STATUS.md / SESSION_LOGS.md, restore the empty stub. Written only when the maintainer explicitly asks for a handoff. Nothing persists there.
-2. `docs/dev/STATUS.md` — always. Current phase/milestone, last verdict with numbers, next actions in order, watch items, operational commands. Rewritten in place (never appended), hard cap ~80 lines; update it in the same commit that appends a session-log entry. If it conflicts with the newest session-log entry, the log wins — say so and fix STATUS.md.
-3. `docs/dev/PLAN.md` — the spec: benchmark protocol and per-phase digests of completed work ("Built" / "What still binds"). Never read any doc whole "for context."
-4. `docs/dev/SESSION_LOGS.md` — dated entries (findings, decisions, run records); append as work lands. Access pattern: `grep -n '^- 20' docs/dev/SESSION_LOGS.md` for the index of entry titles, then Read the chosen entry by offset/limit. Never a broad keyword grep — a term like "self-play" returns tens of KB.
-5. `docs/dev/PLAN_ARCHIVE.md` — Phases 0–4 locked specs, moved verbatim, frozen. Grep it when touching that phase's code or before re-opening any locked decision; never read whole. Any "see PLAN.md" reference to a Phase 0–4 spec resolves here.
+1. `HANDOFF.md` — only if non-empty (mid-handoff). A continuation note for a session resuming after a context clear: read it, fold anything durable into STATUS.md / SESSION_LOGS.md, restore the empty stub. Written only when the maintainer explicitly asks for a handoff. Nothing persists there.
+2. `STATUS.md` — always. Current phase/milestone, last verdict with numbers, next actions in order, watch items, operational commands. Rewritten in place (never appended), hard cap ~80 lines; update it in the same commit that appends a session-log entry. If it conflicts with the newest session-log entry, the log wins — say so and fix STATUS.md.
+3. `PLAN.md` — the spec: benchmark protocol and per-phase digests of completed work ("Built" / "What still binds"). Never read any doc whole "for context."
+4. `SESSION_LOGS.md` — dated entries (findings, decisions, run records); append as work lands. Access pattern: `grep -n '^- 20' SESSION_LOGS.md` for the index of entry titles, then Read the chosen entry by offset/limit. Never a broad keyword grep — a term like "self-play" returns tens of KB.
+5. `PLAN_ARCHIVE.md` — Phases 0–4 locked specs, moved verbatim, frozen. Grep it when touching that phase's code or before re-opening any locked decision; never read whole. Any "see PLAN.md" reference to a Phase 0–4 spec resolves here.
 
 History questions ("what did we decide / measure about X, and why?") go to the `doc-archaeologist` subagent, not to direct reads — its reads cost this session nothing, and it returns the decision with a verbatim quote, date, and file:line. Before proposing anything named in a "What still binds" line, read that phase's archived spec first: those decisions were paid for, and a summary is not grounds to re-open them.
 
